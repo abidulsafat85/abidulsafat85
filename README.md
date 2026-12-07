@@ -14,7 +14,7 @@
 
 ### 👋 About Me
 
-Hi, I'm **Abidul Islam Safat**, a **Software Engineering Student** based in **Dhaka, Bangladesh**.  
+Hi, I'm **Abidul Islam Safat**, a **Software Engineering Student** based in **Dhaka, Bangladesh**.
 I enjoy turning ideas into practical software — from interactive **React & TypeScript** web applications to **Python** automation tools, AI assistants, and foundational **C** programs.
 
 - 🎓 Studying **Software Engineering**
@@ -22,6 +22,26 @@ I enjoy turning ideas into practical software — from interactive **React & Typ
 - 🤖 Exploring **Python, AI Assistants, Document Processing & Analytics Dashboards**
 - 🌱 Continuously leveling up in **Data Structures, Algorithms & System Design**
 - 🤝 Open to collaborating on interesting open-source and student developer projects
+
+---
+
+### 🏎️ Featured 3D Project
+
+<div align="center">
+
+#### **BMW M-Power 3D Drift — Ultra-Cinematic Stunt Arena**
+*Interactive 3D BMW M5 drift & stunt game built with Three.js, WebGL, UnrealBloom post-processing, custom paint studio, nitro boost & phonk audio.*
+
+<p>
+  <a href="https://abidulsafat85.github.io/bmw-m-power-3d-drift/">
+    <img src="https://img.shields.io/badge/▶%20Play%20Live%203D%20Game-D74B35?style=for-the-badge&logo=three.js&logoColor=white" alt="Play Live 3D Game" />
+  </a>
+  <a href="https://github.com/abidulsafat85/bmw-m-power-3d-drift">
+    <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Source Code" />
+  </a>
+</p>
+
+</div>
 
 ---
 
@@ -72,6 +92,7 @@ I enjoy turning ideas into practical software — from interactive **React & Typ
 | **🤖 AI & Automation** | Python-based AI assistants, workflows, and data/analytics dashboards |
 | **📄 Document & Utility Tools** | Client-side PDF, OCR, QR/barcode, and document generation utilities |
 | **⚙️ Core Programming** | Problem solving, algorithms, and console utilities in C & Python |
+
 ---
 
 ### 📊 3D Contribution Graph
