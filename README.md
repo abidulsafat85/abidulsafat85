@@ -72,3 +72,10 @@ I enjoy turning ideas into practical software — from interactive **React & Typ
 | **🤖 AI & Automation** | Python-based AI assistants, workflows, and data/analytics dashboards |
 | **📄 Document & Utility Tools** | Client-side PDF, OCR, QR/barcode, and document generation utilities |
 | **⚙️ Core Programming** | Problem solving, algorithms, and console utilities in C & Python |
+---
+
+### 📊 3D Contribution Graph
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Abidul Islam Safat's 3D Contribution Graph" width="100%" />
+</div>
