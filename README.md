@@ -25,23 +25,14 @@ I enjoy turning ideas into practical software — from interactive **React & Typ
 
 ---
 
-### 🏎️ Featured 3D Project
+### 🚀 Featured Live Projects
 
-<div align="center">
-
-#### **BMW M-Power 3D Drift — Ultra-Cinematic Stunt Arena**
-*Interactive 3D BMW M5 drift & stunt game built with Three.js, WebGL, UnrealBloom post-processing, custom paint studio, nitro boost & phonk audio.*
-
-<p>
-  <a href="https://abidulsafat85.github.io/bmw-m-power-3d-drift/">
-    <img src="https://img.shields.io/badge/▶%20Play%20Live%203D%20Game-D74B35?style=for-the-badge&logo=three.js&logoColor=white" alt="Play Live 3D Game" />
-  </a>
-  <a href="https://github.com/abidulsafat85/bmw-m-power-3d-drift">
-    <img src="https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Source Code" />
-  </a>
-</p>
-
-</div>
+| Project | Description | Tech | Links |
+| :--- | :--- | :--- | :--- |
+| **🏎️ BMW M-Power 3D Drift** | Ultra-cinematic 3D BMW M5 drift & stunt arena with UnrealBloom, paint studio & nitro | Three.js, WebGL, GLB | [▶ Live Demo](https://abidulsafat85.github.io/bmw-m-power-3d-drift/) · [Repo](https://github.com/abidulsafat85/bmw-m-power-3d-drift) |
+| **🛺 Rickshaw Ride 3D** | 3D Bangladeshi cycle-rickshaw game with Dhaka street grid & Uber/Pathao ride system | Three.js, HTML5, JS | [▶ Live Demo](https://abidulsafat85.github.io/rickshaw-ride-3d/) · [Repo](https://github.com/abidulsafat85/rickshaw-ride-3d) |
+| **📄 CV Maker BD (PWA)** | Client-side resume & cover letter builder with 5 templates & 15 top BD universities | HTML5, CSS3, JS, PWA | [▶ Live Demo](https://abidulsafat85.github.io/cv-maker-bd/) · [Repo](https://github.com/abidulsafat85/cv-maker-bd) |
+| **⚡ Rickshaw Rush 3D** | Fast-paced 3D arcade rickshaw pickup/dropoff game with glassmorphic HUD | Three.js, WebGL, JS | [▶ Live Demo](https://abidulsafat85.github.io/rickshaw-rush-3d/) · [Repo](https://github.com/abidulsafat85/rickshaw-rush-3d) |
 
 ---
 
